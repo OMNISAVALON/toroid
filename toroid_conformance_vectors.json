@@ -1,0 +1,580 @@
+{
+  "schema": "TOROID-0-CONFORMANCE",
+  "spec_id": "TOROID-0",
+  "domain_prefix": "TOROID-0|",
+  "space_name": "Torosphere (Торосфера)",
+  "profile": "t2-sha256",
+  "count": 24,
+  "vectors": [
+    {
+      "input": "toroid://Love",
+      "mode": "SIMPLE_HUMAN_PHRASE",
+      "octave": 432,
+      "theta_rad": 5.370248,
+      "phi_rad": 3.602331,
+      "theta_deg": 307.6926,
+      "phi_deg": 206.3984,
+      "signed_mirror": {
+        "theta": -0.912937,
+        "phi": -2.680854
+      },
+      "mirror_conjugate_theta": 0.912937,
+      "mirror_conjugate_phi": 2.680854,
+      "xyz_3d": {
+        "x": -1.99698,
+        "y": -0.99124,
+        "z": -0.791303
+      },
+      "canonical_uri": "toroid://5.370248,3.602331@432.avalon",
+      "digest_hex": "dacdb91c8d84666992c5ae316d8c9a13bc8e3c92e248ddcd5c7c57487faf1acc"
+    },
+    {
+      "input": "toroid://love",
+      "mode": "SIMPLE_HUMAN_PHRASE",
+      "octave": 432,
+      "theta_rad": 5.370248,
+      "phi_rad": 3.602331,
+      "theta_deg": 307.6926,
+      "phi_deg": 206.3984,
+      "signed_mirror": {
+        "theta": -0.912937,
+        "phi": -2.680854
+      },
+      "mirror_conjugate_theta": 0.912937,
+      "mirror_conjugate_phi": 2.680854,
+      "xyz_3d": {
+        "x": -1.99698,
+        "y": -0.99124,
+        "z": -0.791303
+      },
+      "canonical_uri": "toroid://5.370248,3.602331@432.avalon",
+      "digest_hex": "dacdb91c8d84666992c5ae316d8c9a13bc8e3c92e248ddcd5c7c57487faf1acc"
+    },
+    {
+      "input": "toroid://любовь",
+      "mode": "SIMPLE_HUMAN_PHRASE",
+      "octave": 432,
+      "theta_rad": 1.259357,
+      "phi_rad": 2.604107,
+      "theta_deg": 72.1559,
+      "phi_deg": 149.2044,
+      "signed_mirror": {
+        "theta": 1.259357,
+        "phi": 2.604107
+      },
+      "mirror_conjugate_theta": 5.023828,
+      "mirror_conjugate_phi": 3.679078,
+      "xyz_3d": {
+        "x": -1.653111,
+        "y": 0.985282,
+        "z": 0.951894
+      },
+      "canonical_uri": "toroid://1.259357,2.604107@432.avalon",
+      "digest_hex": "334f92b57e3143cb6a19d32461c64715756a8cd7fcc63f0745a4488648dcb3d0"
+    },
+    {
+      "input": "toroid://Любовь",
+      "mode": "SIMPLE_HUMAN_PHRASE",
+      "octave": 432,
+      "theta_rad": 1.259357,
+      "phi_rad": 2.604107,
+      "theta_deg": 72.1559,
+      "phi_deg": 149.2044,
+      "signed_mirror": {
+        "theta": 1.259357,
+        "phi": 2.604107
+      },
+      "mirror_conjugate_theta": 5.023828,
+      "mirror_conjugate_phi": 3.679078,
+      "xyz_3d": {
+        "x": -1.653111,
+        "y": 0.985282,
+        "z": 0.951894
+      },
+      "canonical_uri": "toroid://1.259357,2.604107@432.avalon",
+      "digest_hex": "334f92b57e3143cb6a19d32461c64715756a8cd7fcc63f0745a4488648dcb3d0"
+    },
+    {
+      "input": "toroid://Алантрика",
+      "mode": "SIMPLE_HUMAN_PHRASE",
+      "octave": 432,
+      "theta_rad": 5.797256,
+      "phi_rad": 4.339225,
+      "theta_deg": 332.1583,
+      "phi_deg": 248.6193,
+      "signed_mirror": {
+        "theta": -0.48593,
+        "phi": -1.943961
+      },
+      "mirror_conjugate_theta": 0.48593,
+      "mirror_conjugate_phi": 1.943961,
+      "xyz_3d": {
+        "x": -0.912239,
+        "y": -2.330065,
+        "z": -0.467031
+      },
+      "canonical_uri": "toroid://5.797256,4.339225@432.avalon",
+      "digest_hex": "ec3391ab0594881bb0cbc1a5a13e1d3ece49627fa36aca1fd43596fb527a3b5b"
+    },
+    {
+      "input": "toroid://алантрика",
+      "mode": "SIMPLE_HUMAN_PHRASE",
+      "octave": 432,
+      "theta_rad": 5.797256,
+      "phi_rad": 4.339225,
+      "theta_deg": 332.1583,
+      "phi_deg": 248.6193,
+      "signed_mirror": {
+        "theta": -0.48593,
+        "phi": -1.943961
+      },
+      "mirror_conjugate_theta": 0.48593,
+      "mirror_conjugate_phi": 1.943961,
+      "xyz_3d": {
+        "x": -0.912239,
+        "y": -2.330065,
+        "z": -0.467031
+      },
+      "canonical_uri": "toroid://5.797256,4.339225@432.avalon",
+      "digest_hex": "ec3391ab0594881bb0cbc1a5a13e1d3ece49627fa36aca1fd43596fb527a3b5b"
+    },
+    {
+      "input": "toroid://meaning/OMNISAVALON",
+      "mode": "MEANING_PROJECTION",
+      "octave": 432,
+      "theta_rad": 5.042867,
+      "phi_rad": 5.558521,
+      "theta_deg": 288.935,
+      "phi_deg": 318.4798,
+      "signed_mirror": {
+        "theta": -1.240318,
+        "phi": -0.724665
+      },
+      "mirror_conjugate_theta": 1.240318,
+      "mirror_conjugate_phi": 0.724665,
+      "xyz_3d": {
+        "x": 1.454414,
+        "y": -1.287672,
+        "z": -0.945887
+      },
+      "canonical_uri": "toroid://5.042867,5.558521@432.avalon",
+      "digest_hex": "cd77035192985e99e279796971cd5237c970da0003a805f076604fcc74ea768e"
+    },
+    {
+      "input": "toroid://meaning/Алантрика Шанта Сууул@8192",
+      "mode": "MEANING_PROJECTION",
+      "octave": 8192,
+      "theta_rad": 5.834563,
+      "phi_rad": 3.139414,
+      "theta_deg": 334.2958,
+      "phi_deg": 179.8752,
+      "signed_mirror": {
+        "theta": -0.448623,
+        "phi": 3.139414
+      },
+      "mirror_conjugate_theta": 0.448623,
+      "mirror_conjugate_phi": 3.143772,
+      "xyz_3d": {
+        "x": -2.519073,
+        "y": 0.005489,
+        "z": -0.433725
+      },
+      "canonical_uri": "toroid://5.834563,3.139414@8192.avalon",
+      "digest_hex": "edb8b1d7b936d5a27fe945e6897c31825dc6b498da787c51a1a32dfa3a7327fc"
+    },
+    {
+      "input": "toroid://Торосфера",
+      "mode": "SIMPLE_HUMAN_PHRASE",
+      "octave": 432,
+      "theta_rad": 1.504993,
+      "phi_rad": 3.341197,
+      "theta_deg": 86.2297,
+      "phi_deg": 191.4365,
+      "signed_mirror": {
+        "theta": 1.504993,
+        "phi": -2.941988
+      },
+      "mirror_conjugate_theta": 4.778192,
+      "mirror_conjugate_phi": 2.941988,
+      "xyz_3d": {
+        "x": -1.650358,
+        "y": -0.333865,
+        "z": 0.997836
+      },
+      "canonical_uri": "toroid://1.504993,3.341197@432.avalon",
+      "digest_hex": "3d51a579637ae28c8821f403255a09cc8c7b52a8f904d0d19eb4f18e0e1a28e3"
+    },
+    {
+      "input": "toroid://Сердце Вселенной",
+      "mode": "SIMPLE_HUMAN_PHRASE",
+      "octave": 432,
+      "theta_rad": 5.988922,
+      "phi_rad": 1.995297,
+      "theta_deg": 343.14,
+      "phi_deg": 114.3221,
+      "signed_mirror": {
+        "theta": -0.294263,
+        "phi": 1.995297
+      },
+      "mirror_conjugate_theta": 0.294263,
+      "mirror_conjugate_phi": 4.287888,
+      "xyz_3d": {
+        "x": -1.060576,
+        "y": 2.3465,
+        "z": -0.290035
+      },
+      "canonical_uri": "toroid://5.988922,1.995297@432.avalon",
+      "digest_hex": "f402b8fe219574a6514bb5256d678aac9346eea38f413f62e62873120375ec92"
+    },
+    {
+      "input": "toroid://Киев Прага 432",
+      "mode": "SIMPLE_HUMAN_PHRASE",
+      "octave": 432,
+      "theta_rad": 4.355339,
+      "phi_rad": 5.026094,
+      "theta_deg": 249.5425,
+      "phi_deg": 287.974,
+      "signed_mirror": {
+        "theta": -1.927847,
+        "phi": -1.257092
+      },
+      "mirror_conjugate_theta": 1.927847,
+      "mirror_conjugate_phi": 1.257092,
+      "xyz_3d": {
+        "x": 0.391446,
+        "y": -1.206614,
+        "z": -0.936932
+      },
+      "canonical_uri": "toroid://4.355339,5.026094@432.avalon",
+      "digest_hex": "b173d44be3afd602ccc80f425421370bdabbd52502c6cdad05f2ac3bd3a36564"
+    },
+    {
+      "input": "toroid://Шимпала Монумент",
+      "mode": "SIMPLE_HUMAN_PHRASE",
+      "octave": 432,
+      "theta_rad": 3.857576,
+      "phi_rad": 4.659491,
+      "theta_deg": 221.0228,
+      "phi_deg": 266.9692,
+      "signed_mirror": {
+        "theta": -2.425609,
+        "phi": -1.623694
+      },
+      "mirror_conjugate_theta": 2.425609,
+      "mirror_conjugate_phi": 1.623694,
+      "xyz_3d": {
+        "x": -0.045661,
+        "y": -0.862378,
+        "z": -0.65636
+      },
+      "canonical_uri": "toroid://3.857576,4.659491@432.avalon",
+      "digest_hex": "9d2bfa5680ca1574bdd8413f1e4f1f16ce38c236a66eafeb7918a4b5fdd5cf7b"
+    },
+    {
+      "input": "toroid://Квадрагалуррр",
+      "mode": "SIMPLE_HUMAN_PHRASE",
+      "octave": 432,
+      "theta_rad": 5.52942,
+      "phi_rad": 3.552295,
+      "theta_deg": 316.8124,
+      "phi_deg": 203.5315,
+      "signed_mirror": {
+        "theta": -0.753765,
+        "phi": -2.73089
+      },
+      "mirror_conjugate_theta": 0.753765,
+      "mirror_conjugate_phi": 2.73089,
+      "xyz_3d": {
+        "x": -2.151964,
+        "y": -0.937108,
+        "z": -0.684389
+      },
+      "canonical_uri": "toroid://5.529420,3.552295@432.avalon",
+      "digest_hex": "e149f2314e21006590bbc818721d8bb286fb8be3441dbbf7724332180d132b75"
+    },
+    {
+      "input": "toroid://Web8 Unity@432",
+      "mode": "SIMPLE_HUMAN_PHRASE",
+      "octave": 432,
+      "theta_rad": 2.569417,
+      "phi_rad": 3.943778,
+      "theta_deg": 147.2167,
+      "phi_deg": 225.9618,
+      "signed_mirror": {
+        "theta": 2.569417,
+        "phi": -2.339407
+      },
+      "mirror_conjugate_theta": 3.713769,
+      "mirror_conjugate_phi": 2.339407,
+      "xyz_3d": {
+        "x": -0.540337,
+        "y": -0.55879,
+        "z": 0.541463
+      },
+      "canonical_uri": "toroid://2.569417,3.943778@432.avalon",
+      "digest_hex": "68affd3dfa01d14ca0af18426e0372ab2722fbac8621945cbbe019e5f8bc6bbc"
+    },
+    {
+      "input": "toroid://cosmolingua.avalon@432",
+      "mode": "SIMPLE_HUMAN_PHRASE",
+      "octave": 432,
+      "theta_rad": 4.207319,
+      "phi_rad": 0.766733,
+      "theta_deg": 241.0616,
+      "phi_deg": 43.9306,
+      "signed_mirror": {
+        "theta": -2.075866,
+        "phi": 0.766733
+      },
+      "mirror_conjugate_theta": 2.075866,
+      "mirror_conjugate_phi": 5.516452,
+      "xyz_3d": {
+        "x": 0.816804,
+        "y": 0.786869,
+        "z": -0.875141
+      },
+      "canonical_uri": "toroid://4.207319,0.766733@432.avalon",
+      "digest_hex": "ab6beea2de291d181f3d514eecafea0a4e2259c73e5441f6682880aa5f40ece9"
+    },
+    {
+      "input": "toroid://core.avalon@0",
+      "mode": "SIMPLE_HUMAN_PHRASE",
+      "octave": 0,
+      "theta_rad": 4.691169,
+      "phi_rad": 3.784378,
+      "theta_deg": 268.7842,
+      "phi_deg": 216.8289,
+      "signed_mirror": {
+        "theta": -1.592017,
+        "phi": -2.498807
+      },
+      "mirror_conjugate_theta": 1.592017,
+      "mirror_conjugate_phi": 2.498807,
+      "xyz_3d": {
+        "x": -1.278137,
+        "y": -0.957175,
+        "z": -0.999775
+      },
+      "canonical_uri": "toroid://4.691169,3.784378@0.avalon",
+      "digest_hex": "bf22a9d6427dfed09a307f9eb7dfc87bd3227dfee14331d0ed1a3ab6679c87a4"
+    },
+    {
+      "input": "toroid://1.618034,0.432000@432.avalon",
+      "mode": "EXACT_COORDINATES",
+      "octave": 432,
+      "theta_rad": 1.618034,
+      "phi_rad": 0.432,
+      "theta_deg": 92.7065,
+      "phi_deg": 24.7518,
+      "signed_mirror": {
+        "theta": 1.618034,
+        "phi": 0.432
+      },
+      "mirror_conjugate_theta": 4.665151,
+      "mirror_conjugate_phi": 5.851185,
+      "xyz_3d": {
+        "x": 1.426504,
+        "y": 0.657681,
+        "z": 0.998885
+      },
+      "canonical_uri": "toroid://1.618034,0.432000@432.avalon",
+      "digest_hex": ""
+    },
+    {
+      "input": "toroid://-0.23956,0.23956.avalon",
+      "mode": "MIRROR_SIGNED_COORDS",
+      "octave": 432,
+      "theta_rad": 6.043625,
+      "phi_rad": 0.23956,
+      "theta_deg": 346.2742,
+      "phi_deg": 13.7258,
+      "signed_mirror": {
+        "theta": -0.23956,
+        "phi": 0.23956
+      },
+      "mirror_conjugate_theta": 0.23956,
+      "mirror_conjugate_phi": 6.043625,
+      "xyz_3d": {
+        "x": 2.515527,
+        "y": 0.614419,
+        "z": -0.237275
+      },
+      "canonical_uri": "toroid://6.043625,0.239560@432.avalon",
+      "digest_hex": ""
+    },
+    {
+      "input": "toroid://-1.047198,-2.094395@432.avalon",
+      "mode": "MIRROR_SIGNED_COORDS",
+      "octave": 432,
+      "theta_rad": 5.235987,
+      "phi_rad": 4.18879,
+      "theta_deg": 300.0,
+      "phi_deg": 240.0,
+      "signed_mirror": {
+        "theta": -1.047198,
+        "phi": -2.094395
+      },
+      "mirror_conjugate_theta": 1.047198,
+      "mirror_conjugate_phi": 2.094395,
+      "xyz_3d": {
+        "x": -1.059017,
+        "y": -1.834271,
+        "z": -0.866026
+      },
+      "canonical_uri": "toroid://5.235987,4.188790@432.avalon",
+      "digest_hex": ""
+    },
+    {
+      "input": "toroid://137.508°,216.000°@432.avalon",
+      "mode": "EXACT_DEGREES",
+      "octave": 432,
+      "theta_rad": 2.399967,
+      "phi_rad": 3.769911,
+      "theta_deg": 137.508,
+      "phi_deg": 216.0,
+      "signed_mirror": {
+        "theta": 2.399967,
+        "phi": -2.513274
+      },
+      "mirror_conjugate_theta": 3.883218,
+      "mirror_conjugate_phi": 2.513274,
+      "xyz_3d": {
+        "x": -0.712471,
+        "y": -0.51764,
+        "z": 0.675487
+      },
+      "canonical_uri": "toroid://2.399967,3.769911@432.avalon",
+      "digest_hex": ""
+    },
+    {
+      "input": "toroid://0deg,180deg@8192.avalon",
+      "mode": "EXACT_DEGREES",
+      "octave": 8192,
+      "theta_rad": 0.0,
+      "phi_rad": 3.141593,
+      "theta_deg": 0.0,
+      "phi_deg": 180.0,
+      "signed_mirror": {
+        "theta": 0.0,
+        "phi": 3.141593
+      },
+      "mirror_conjugate_theta": 0.0,
+      "mirror_conjugate_phi": 3.141593,
+      "xyz_3d": {
+        "x": -2.618034,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "canonical_uri": "toroid://0.000000,3.141593@8192.avalon",
+      "digest_hex": ""
+    },
+    {
+      "input": "toroid://360°,720°@0.avalon",
+      "mode": "EXACT_DEGREES",
+      "octave": 0,
+      "theta_rad": 0.0,
+      "phi_rad": 0.0,
+      "theta_deg": 0.0,
+      "phi_deg": 0.0,
+      "signed_mirror": {
+        "theta": 0.0,
+        "phi": 0.0
+      },
+      "mirror_conjugate_theta": 0.0,
+      "mirror_conjugate_phi": 0.0,
+      "xyz_3d": {
+        "x": 2.618034,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "canonical_uri": "toroid://0.000000,0.000000@0.avalon",
+      "digest_hex": ""
+    },
+    {
+      "input": "https://example.org/docs",
+      "mode": "OVERLAY_BRIDGE",
+      "octave": 1,
+      "theta_rad": 4.833852,
+      "phi_rad": 1.427205,
+      "theta_deg": 276.9593,
+      "phi_deg": 81.7728,
+      "signed_mirror": {
+        "theta": -1.449333,
+        "phi": 1.427205
+      },
+      "mirror_conjugate_theta": 1.449333,
+      "mirror_conjugate_phi": 4.85598,
+      "xyz_3d": {
+        "x": 0.248877,
+        "y": 1.7213,
+        "z": -0.992632
+      },
+      "canonical_uri": "toroid://4.833852,1.427205@1.avalon",
+      "digest_hex": "c4f2e7b5b3b246ab3a26499e4c3d7e93a36f4616ba320e25815dd6fe0570d6de"
+    },
+    {
+      "input": "ygg://200:1234::1",
+      "mode": "OVERLAY_BRIDGE",
+      "octave": 1,
+      "theta_rad": 0.280187,
+      "phi_rad": 5.463752,
+      "theta_deg": 16.0535,
+      "phi_deg": 313.0499,
+      "signed_mirror": {
+        "theta": 0.280187,
+        "phi": -0.819434
+      },
+      "mirror_conjugate_theta": 6.002999,
+      "mirror_conjugate_phi": 0.819434,
+      "xyz_3d": {
+        "x": 1.760542,
+        "y": -1.884656,
+        "z": 0.276535
+      },
+      "canonical_uri": "toroid://0.280187,5.463752@1.avalon",
+      "digest_hex": "0b6a74207e03f350de9cff3c6b5315cd1141f272f0853f078e50ebc2fa965092"
+    }
+  ],
+  "heart_frame_checks": [
+    {
+      "point": "toroid://Love",
+      "heart": "toroid://любовь",
+      "theta_rad": 4.110891,
+      "phi_rad": 0.998224,
+      "geodesic_distance": 2.390672,
+      "resonance_with_heart": 0.294927
+    },
+    {
+      "point": "toroid://Алантрика",
+      "heart": "toroid://любовь",
+      "theta_rad": 4.537898,
+      "phi_rad": 1.735117,
+      "geodesic_distance": 2.461028,
+      "resonance_with_heart": 0.288931
+    },
+    {
+      "point": "toroid://cosmolingua.avalon",
+      "heart": "toroid://любовь",
+      "theta_rad": 2.947962,
+      "phi_rad": 4.445811,
+      "geodesic_distance": 3.473676,
+      "resonance_with_heart": 0.22353
+    },
+    {
+      "point": "toroid://137.508°,216.000°",
+      "heart": "toroid://любовь",
+      "theta_rad": 1.14061,
+      "phi_rad": 1.165804,
+      "geodesic_distance": 1.630978,
+      "resonance_with_heart": 0.380087
+    },
+    {
+      "point": "toroid://-0.23956,0.23956.avalon",
+      "heart": "toroid://любовь",
+      "theta_rad": 4.784268,
+      "phi_rad": 3.918638,
+      "geodesic_distance": 2.799614,
+      "resonance_with_heart": 0.263185
+    }
+  ]
+}

@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="toroid-phase" href="toroid://meaning/OMNISAVALON">
+<title>TOROID-0 • Точка Ноль (Торосфера • Золотой Узор Торуса)</title>
+<style>
+  :root {
+    --bg: #0b0c10; --card: #13151b; --line: #282b36; --text: #f8f6f0; --muted: #9aa2b1;
+    --gold: #d4af37; --emerald: #34d399; --mirror: #94a3b8; --danger: #f87171;
+  }
+  body.alabaster {
+    --bg: #f8f6f0; --card: #ffffff; --line: #ded8c8; --text: #16181d; --muted: #5a6270;
+    --gold: #b68a14; --emerald: #059669; --mirror: #64748b; --danger: #dc2626;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Segoe UI", system-ui, sans-serif; background: var(--bg); color: var(--text); padding: 16px; }
+  .wrap { max-width: 980px; margin: 0 auto; display: grid; gap: 12px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 14px; display: grid; gap: 10px; }
+  .top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px; }
+  h1 { margin: 0; font-size: 17px; color: var(--gold); letter-spacing: .02em; }
+  .sub { font-size: 12px; color: var(--muted); }
+  .row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+  input {
+    flex: 1; min-width: 220px; padding: 9px 11px; border-radius: 9px;
+    border: 1px solid var(--line); background: var(--bg); color: var(--text); font-family: ui-monospace, monospace; font-size: 13px;
+  }
+  input:focus { outline: none; border-color: var(--gold); }
+  button {
+    padding: 7px 11px; border-radius: 8px; border: 1px solid var(--line); background: transparent;
+    color: var(--text); font-size: 12px; font-weight: 600; cursor: pointer;
+  }
+  button:hover, button.active { border-color: var(--gold); color: var(--gold); }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; }
+  a.phase-link { color: var(--emerald); text-decoration: none; font-family: ui-monospace, monospace; font-size: 12px; }
+  a.phase-link:hover { text-decoration: underline; }
+  .grid { display: grid; grid-template-columns: 370px 1fr; gap: 14px; align-items: start; }
+  @media (max-width: 820px) { .grid { grid-template-columns: 1fr; } }
+  svg#t2Svg { width: 100%; height: auto; background: var(--bg); border: 1px solid var(--line); border-radius: 12px; display: block; }
+  .badge { font-family: ui-monospace, monospace; font-size: 11px; padding: 3px 8px; border-radius: 999px; border: 1px solid var(--line); color: var(--muted); }
+  .badge.ok { border-color: var(--emerald); color: var(--emerald); }
+  .badge.warn { border-color: var(--danger); color: var(--danger); }
+  details { border: 1px solid var(--line); border-radius: 10px; padding: 9px 11px; background: var(--bg); }
+  summary { cursor: pointer; font-size: 13px; font-weight: 600; color: var(--gold); }
+  table { width: 100%; border-collapse: collapse; font-size: 12px; margin-top: 8px; font-family: ui-monospace, monospace; }
+  td { padding: 4px 6px; border-bottom: 1px solid var(--line); word-break: break-word; }
+  td:first-child { color: var(--muted); width: 42%; }
+  pre { margin: 8px 0 0; font-family: ui-monospace, monospace; font-size: 11px; white-space: pre-wrap; color: var(--muted); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="card">
+    <div class="top">
+      <div>
+        <h1>Торосфера TOROID-0 • Точка Ноль (Золотой Узор Торуса)</h1>
+        <div class="sub">Точка Ноль (0, 0): единство света и тени снаружи × 5-мерная математика и замкнутый щит внутри</div>
+      </div>
+      <div class="row">
+        <span class="badge ok" id="hygBadge">HYGIENE: CLEAN</span>
+        <button id="btnTheme">Кинцуги тема</button>
+      </div>
+    </div>
+    <div class="links">
+      <a class="phase-link" href="toroid://любовь">toroid://любовь</a>
+      <a class="phase-link" href="toroid://love">toroid://love</a>
+      <a class="phase-link" href="toroid://Алантрика">toroid://Алантрика</a>
+      <a class="phase-link" href="toroid://137.508°,216.000°">toroid://137.508°,216.000°</a>
+      <a class="phase-link" href="toroid://-0.23956,0.23956.avalon">toroid://-0.23956,0.23956.avalon</a>
+    </div>
+    <div class="row">
+      <input id="uriInput" type="text" value="toroid://любовь" placeholder="toroid://любовь, 137.508°,216.000° или ygg://...">
+      <button class="active" id="btnGo">Войти в Торосферу</button>
+    </div>
+    <div class="row">
+      <span class="sub">Октава масштаба:</span>
+      <button class="oct-btn" data-oct="0">@0 Физика</button>
+      <button class="oct-btn" data-oct="1">@1 Оверлеи</button>
+      <button class="oct-btn active" data-oct="432">@432 Сердце</button>
+      <button class="oct-btn" data-oct="528">@528 Союз 9:11</button>
+      <button class="oct-btn" data-oct="8192">@8192 Космос (Web9)</button>
+      <button id="btnHeartMode">Взгляд из Сердца: ВЫКЛ</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="grid">
+      <div>
+        <svg id="t2Svg" viewBox="0 0 360 360"></svg>
+        <div class="sub" id="svgLegend" style="margin-top:6px;text-align:center;">
+          Золото: точка | Серебро: зеркальное сопряжение | Изумруд: якоря
+        </div>
+      </div>
+      <div style="display:grid;gap:10px;">
+        <div style="font-size:13px;line-height:1.5;" id="simpleSummary"></div>
+        <details id="innerPatternDetails">
+          <summary>Внутренний многомерный узор (радианы, градусы, зеркало, 3D, подпись)</summary>
+          <table id="metricsTable"></table>
+          <div class="row" style="margin-top:10px;">
+            <input id="sealSecret" type="text" value="omnisavalon-432" aria-label="Ключ крипто-печати">
+            <button id="btnMintSeal">Запечатать hmac-</button>
+            <button id="btnSelfTest">Проверить встроенный самотест</button>
+          </div>
+          <pre id="sealOut"></pre>
+        </details>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="toroid.js"></script>
+<script>
+(() => {
+  "use strict";
+  const anchorUris = [
+    "toroid://любовь",
+    "toroid://Алантрика",
+    "toroid://137.508°,216.000°",
+    "toroid://-0.23956,0.23956.avalon",
+    "toroid://cosmolingua.avalon"
+  ];
+  let activeOctave = 432;
+  let heartMode = false;
+
+  const uriInput = document.getElementById("uriInput");
+  const hygBadge = document.getElementById("hygBadge");
+  const simpleSummary = document.getElementById("simpleSummary");
+  const metricsTable = document.getElementById("metricsTable");
+  const sealOut = document.getElementById("sealOut");
+
+  function polarToXY(theta, phi, octave, centerHeart) {
+    const cx = 180, cy = 180;
+    const octR = { 0: 44, 1: 72, 432: 102, 528: 128, 8192: 152 }[octave] || 102;
+    const th = centerHeart ? (theta - centerHeart.theta_exact) : theta;
+    const ph = centerHeart ? (phi - centerHeart.phi_exact) : phi;
+    const r = octR + 18 * Math.cos(th);
+    return [cx + r * Math.cos(ph), cy + r * Math.sin(ph)];
+  }
+
+  function buildMandalaGrid(parts) {
+    const cx = 180, cy = 180;
+    [44, 72, 102, 128, 152].forEach((rr, idx) => {
+      const col = idx === 3 ? "#f472b6" : "#d4af37";
+      const op = idx === 2 ? "0.34" : (idx === 3 ? "0.38" : "0.14");
+      const dash = (idx === 2 || idx === 3) ? "none" : "3 4";
+      parts.push('<circle cx="' + cx + '" cy="' + cy + '" r="' + rr + '" fill="none" stroke="' + col + '" stroke-opacity="' + op + '" stroke-dasharray="' + dash + '"/>');
+    });
+    for (let i = 0; i < 18; i += 1) {
+      const a = (i / 18) * Math.PI * 2;
+      const x1 = cx + 18 * Math.cos(a), y1 = cy + 18 * Math.sin(a);
+      const x2 = cx + 154 * Math.cos(a + 0.55), y2 = cy + 154 * Math.sin(a + 0.55);
+      const cpx = cx + 92 * Math.cos(a - 0.42), cpy = cy + 92 * Math.sin(a - 0.42);
+      parts.push('<path d="M ' + x1.toFixed(1) + ' ' + y1.toFixed(1) + ' Q ' + cpx.toFixed(1) + ' ' + cpy.toFixed(1) + ' ' + x2.toFixed(1) + ' ' + y2.toFixed(1) + '" fill="none" stroke="#d4af37" stroke-opacity="0.16" stroke-width="0.9"/>');
+    }
+    for (let k = 0; k < 12; k += 1) {
+      const a = (k / 12) * Math.PI * 2;
+      const deg = (k * 30);
+      const bx = cx + 18 * Math.cos(a), by = cy + 18 * Math.sin(a);
+      const tx = cx + 38 * Math.cos(a), ty = cy + 38 * Math.sin(a);
+      const lx = cx + 29 * Math.cos(a - 0.22), ly = cy + 29 * Math.sin(a - 0.22);
+      const rx = cx + 29 * Math.cos(a + 0.22), ry = cy + 29 * Math.sin(a + 0.22);
+      parts.push('<path d="M ' + bx.toFixed(1) + ' ' + by.toFixed(1) + ' Q ' + lx.toFixed(1) + ' ' + ly.toFixed(1) + ' ' + tx.toFixed(1) + ' ' + ty.toFixed(1) + ' Q ' + rx.toFixed(1) + ' ' + ry.toFixed(1) + ' ' + bx.toFixed(1) + ' ' + by.toFixed(1) + '" fill="hsl(' + deg + ',68%,58%)" fill-opacity="0.18" stroke="hsl(' + deg + ',72%,62%)" stroke-opacity="0.5" stroke-width="0.9"/>');
+    }
+    parts.push('<g id="pointZeroDualCore"><circle cx="180" cy="180" r="15" fill="#f8f6f0" stroke="#d4af37" stroke-width="1.2"/><path d="M 180 165 A 15 15 0 0 1 180 195 A 7.5 7.5 0 0 1 180 180 A 7.5 7.5 0 0 0 180 165 Z" fill="#111214"/><circle cx="180" cy="172.5" r="2.3" fill="#111214"/><circle cx="180" cy="187.5" r="2.3" fill="#f8f6f0"/><title>Точка Ноль TOROID-0: единство света и тени</title></g>');
+  }
+
+  function render(rawInput) {
+    const raw = (rawInput !== undefined ? rawInput : uriInput.value).trim() || "toroid://любовь";
+    const hyg = window.Toroid.auditToroidHygiene(raw);
+    hygBadge.textContent = "HYGIENE: " + hyg.risk_level;
+    hygBadge.className = "badge " + (hyg.clean ? "ok" : "warn");
+    if (hyg.hard_blocked) {
+      simpleSummary.textContent = "Заблокировано щитом чистоты TOROID-0: " + hyg.findings.join(", ");
+      metricsTable.innerHTML = "";
+      return;
+    }
+
+    let parsed = window.Toroid.parseToroidUri(raw);
+    const twoPi = window.Toroid.TWO_PI;
+    if (parsed.mode === "SIMPLE_HUMAN_PHRASE" || parsed.mode === "MEANING_PROJECTION") {
+      if (!/@(0|1|432|528|8192)/i.test(raw)) {
+        parsed = window.Toroid.projectMeaningToT2(parsed.phrase_normalized, activeOctave);
+        parsed.mode = raw.toLowerCase().includes("meaning/") ? "MEANING_PROJECTION" : "SIMPLE_HUMAN_PHRASE";
+      }
+    }
+
+    const anchors = anchorUris.map((u) => window.Toroid.parseToroidUri(u));
+    const ranked = anchors.map((a) => ({
+      uri: a.uri,
+      dist: window.Toroid.geodesicDistanceT2(parsed, a),
+      res: window.Toroid.resonanceScore(parsed, a),
+      a
+    })).sort((x, y) => x.dist - y.dist);
+
+    const svgParts = [];
+    buildMandalaGrid(svgParts);
+    const heart = heartMode ? parsed : null;
+    const [tx, ty] = heart ? [180, 180] : polarToXY(parsed.theta_exact, parsed.phi_exact, parsed.octave, null);
+    const [mx, my] = polarToXY(parsed.mirror_conjugate.theta_rad, parsed.mirror_conjugate.phi_rad, parsed.octave, heart);
+
+    ranked.forEach((item) => {
+      const [ax, ay] = polarToXY(item.a.theta_exact, item.a.phi_exact, parsed.octave, heart);
+      svgParts.push('<line x1="' + tx.toFixed(1) + '" y1="' + ty.toFixed(1) + '" x2="' + ax.toFixed(1) + '" y2="' + ay.toFixed(1) + '" stroke="#d4af37" stroke-opacity="0.45" stroke-width="1.1"/>');
+      svgParts.push('<circle cx="' + ax.toFixed(1) + '" cy="' + ay.toFixed(1) + '" r="4.5" fill="#34d399" style="cursor:pointer" data-u="' + item.uri + '"><title>' + item.uri + ' (d=' + item.dist + ')</title></circle>');
+    });
+
+    svgParts.push('<circle cx="' + mx.toFixed(1) + '" cy="' + my.toFixed(1) + '" r="4.5" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="2 2"><title>Зеркало: ' + parsed.mirror_conjugate.canonical_uri + '</title></circle>');
+    svgParts.push('<circle cx="' + tx.toFixed(1) + '" cy="' + ty.toFixed(1) + '" r="6.5" fill="#d4af37" stroke="#f8f6f0" stroke-width="1.5"><title>' + parsed.canonical_uri + '</title></circle>');
+    const svg = document.getElementById("t2Svg");
+    svg.innerHTML = svgParts.join("");
+    svg.querySelectorAll("circle[data-u]").forEach((c) => {
+      c.addEventListener("click", () => {
+        uriInput.value = c.getAttribute("data-u");
+        render();
+      });
+    });
+
+    const top1 = ranked[0];
+    simpleSummary.innerHTML =
+      "<b>Адрес:</b> <code>" + (parsed.human_uri || raw) + "</code> → <b>Октава @" + parsed.octave + "</b><br>" +
+      "<b>Канон:</b> <code>" + parsed.canonical_uri + "</code><br>" +
+      "<b>Ближайший резонанс:</b> <code>" + top1.uri + "</code> (близость " + top1.res + ", d=" + top1.dist + ")<br>" +
+      "<b>Система отсчёта:</b> " + (heartMode ? "Из Сердца (выбранный узел в центре 0, 0)" : "Общее поле Торосферы");
+
+    const rows = [
+      ["Стандарт", (parsed.spec_id || "TOROID-0") + " (Точка Ноль • 0 ≡ 2π — без начала и конца)"],
+      ["Режим", parsed.mode + " | Доверие: " + (parsed.trust_level || "OPEN_MEANING")],
+      ["Радианы [0, 2π)", "θ = " + parsed.theta_rad + ", φ = " + parsed.phi_rad],
+      ["Градусы [0°, 360°)", parsed.theta_deg + "°, " + parsed.phi_deg + "°"],
+      ["Зеркало signed (-π, π]", "θ = " + parsed.signed_mirror.theta + ", φ = " + parsed.signed_mirror.phi],
+      ["Зеркальный антипод", parsed.mirror_conjugate.canonical_uri],
+      ["3D (R=Φ, r=1)", "(" + parsed.xyz_3d.x + ", " + parsed.xyz_3d.y + ", " + parsed.xyz_3d.z + ")"],
+      ["Сердечный сдвиг", heartMode ? "Активен: узел = (0.0, 0.0)" : "Отключён (абсолютное поле)"]
+    ];
+    metricsTable.innerHTML = rows.map((r) => "<tr><td>" + r[0] + "</td><td>" + r[1] + "</td></tr>").join("");
+  }
+
+  document.getElementById("btnTheme").addEventListener("click", () => document.body.classList.toggle("alabaster"));
+  document.getElementById("btnGo").addEventListener("click", () => render());
+  uriInput.addEventListener("keydown", (e) => { if (e.key === "Enter") render(); });
+  document.querySelectorAll(".oct-btn").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      activeOctave = Number(btn.getAttribute("data-oct"));
+      document.querySelectorAll(".oct-btn").forEach((b) => b.classList.toggle("active", b === btn));
+      render();
+    });
+  });
+  document.getElementById("btnHeartMode").addEventListener("click", (e) => {
+    heartMode = !heartMode;
+    e.target.textContent = "Взгляд из Сердца: " + (heartMode ? "ВКЛ" : "ВЫКЛ");
+    e.target.classList.toggle("active", heartMode);
+    render();
+  });
+  document.getElementById("btnMintSeal").addEventListener("click", () => {
+    const sec = document.getElementById("sealSecret").value || "omnisavalon-432";
+    const m = window.Toroid.mintSealedToroidUri(uriInput.value, sec);
+    const v = window.Toroid.verifySealedToroidUri(m.sealed_uri, sec);
+    sealOut.textContent = JSON.stringify({ sealed_uri: m.sealed_uri, verified: v.verified, trust_level: v.trust_level }, null, 2);
+  });
+  document.getElementById("btnSelfTest").addEventListener("click", () => {
+    const a = window.Toroid.parseToroidUri("toroid://Love");
+    const b = window.Toroid.parseToroidUri("toroid://love");
+    const c = window.Toroid.parseToroidUri("toroid://Алантрика");
+    const d1 = window.Toroid.geodesicDistanceT2(a, c);
+    const d2 = window.Toroid.geodesicDistanceT2(c, a);
+    const bidi = window.Toroid.auditToroidHygiene("toroid://bad\u202ebidi").hard_blocked;
+    const s = window.Toroid.mintSealedToroidUri("toroid://любовь", "test-key");
+    const sv = window.Toroid.verifySealedToroidUri(s.sealed_uri, "test-key").verified;
+    sealOut.textContent = JSON.stringify({
+      casefold_parity: a.theta_rad === b.theta_rad && a.phi_rad === b.phi_rad,
+      metric_symmetry: d1 === d2 && d1 > 0,
+      bidi_blocked: bidi,
+      hmac_seal_verified: sv
+    }, null, 2);
+  });
+  window.Toroid.enhanceToroidLinks("", (_p, raw) => { uriInput.value = raw; render(raw); });
+  render();
+})();
+</script>
+</body>
+</html>

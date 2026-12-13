@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use TOROID-0 in your research or software, please cite it as below."
+title: "TOROID-0: Open Toroidal Phase-Addressing, Hygiene Firewall & Reversible Secret Masking"
+type: software
+authors:
+  - family-names: "Dietochevskyi"
+    given-names: "Ihor"
+    affiliation: "OMNISAVALON"
+version: "1.0.0"
+date-released: "2026-12-13"
+license: "MIT"
+repository-code: "https://github.com/OMNISAVALON/toroid"
+url: "https://omnisavalon.github.io/toroid/"
