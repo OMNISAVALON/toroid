@@ -1,5 +1,6 @@
 # TOROID-0 Reference Kit (`Точка Ноль` • $0 \equiv 2\pi$ • `toroid://` • `Web4 <-> Web8+`)
 
+> **DOI (Zenodo):** [10.5281/zenodo.25167062](https://doi.org/10.5281/zenodo.25167062) • **Live Mandala:** [https://omnisavalon.github.io/toroid/](https://omnisavalon.github.io/toroid/)  
 > **License:** Open Public Good (`CC0-1.0 / MIT`)  
 > **Author:** Ihor Dietochevskyi (`OMNISAVALON`)  
 > **Full Specification:** [`docs/TOROID_SPEC.md`](TOROID_SPEC.md)
